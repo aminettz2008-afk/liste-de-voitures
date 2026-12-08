@@ -4,7 +4,7 @@ let listeVoitures = [
         modele: "2008",
         annee: 2024,
         prix: 25000,
-        photo: "voitures/peugeot.webp",
+        photo: "peugeot.webp",
         indisponibleInitial: false,
         cliqueParClient: false
     },
