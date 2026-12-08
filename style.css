@@ -1,0 +1,9 @@
+.grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; padding: 1rem; }
+.carte { text-align: center; }
+.image-container { border-radius: 12px; overflow: hidden; border: 4px solid transparent; position: relative; cursor: pointer; }
+.image-container img { width: 100%; height: 200px; object-fit: cover; display: block; }
+
+.deja-absent { border-color: red; }
+
+.clique-absent { border-color: red; }
+.clique-absent::after { content: ""; position: absolute; inset: 0; background: rgba(255, 0, 0, 0.4); }
